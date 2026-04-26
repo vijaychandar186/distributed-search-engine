@@ -1,0 +1,94 @@
+# ── Open Data / Public APIs ───────────────────────────────────────────────
+https://api.publicapis.org
+https://data.europa.eu
+https://catalog.data.gov
+https://data.nasa.gov
+https://earthdata.nasa.gov
+https://opendata.cityofnewyork.us
+https://data.worldbank.org
+https://data.un.org
+
+# ── Developer / Tech Docs (usually crawlable) ─────────────────────────────
+https://developer.mozilla.org
+https://docs.python.org/3/
+https://go.dev/doc/
+https://doc.rust-lang.org
+https://kubernetes.io/docs/
+https://nodejs.org/docs/latest/api/
+https://www.gnu.org/manual/
+
+# ── Research / Academic (open access heavy) ───────────────────────────────
+https://core.ac.uk
+https://doaj.org
+https://plos.org
+https://www.ncbi.nlm.nih.gov/pmc/
+https://europepmc.org
+https://www.semanticscholar.org
+https://dblp.org
+
+# ── Blogs / Engineering (generally crawl-safe) ────────────────────────────
+https://engineering.fb.com
+https://netflixtechblog.com
+https://blog.cloudflare.com
+https://aws.amazon.com/blogs/
+https://stripe.com/blog
+https://slack.engineering
+https://dropbox.tech
+https://openai.com/blog
+
+# ── News (less restrictive than major outlets) ────────────────────────────
+https://www.reuters.com
+https://www.aljazeera.com
+https://www.npr.org
+https://www.propublica.org
+https://www.voanews.com
+
+# ── Wikis / Structured Content ────────────────────────────────────────────
+https://www.wikidata.org
+https://commons.wikimedia.org
+https://en.wikibooks.org
+https://en.wikiversity.org
+https://en.wikisource.org
+
+# ── Forums / Community (HTML-rich, crawlable) ─────────────────────────────
+https://stackoverflow.com/questions
+https://superuser.com
+https://serverfault.com
+https://news.ycombinator.com/newest
+https://lobste.rs
+
+# ── Government / International ────────────────────────────────────────────
+https://www.cdc.gov
+https://www.loc.gov
+https://www.archives.gov
+https://www.usgs.gov
+https://www.noaa.gov
+https://www.imf.org
+https://www.wto.org
+
+# ── Books / Text Archives ────────────────────────────────────────────────
+https://standardebooks.org
+https://manybooks.net
+https://librivox.org
+https://www.sacred-texts.com
+
+# ── Science / General Knowledge ───────────────────────────────────────────
+https://phys.org
+https://www.scienceopen.com
+https://chem.libretexts.org
+https://bio.libretexts.org
+https://math.libretexts.org
+
+# ── Education / Courses ──────────────────────────────────────────────────
+https://www.edx.org
+https://www.futurelearn.com
+https://ocw.tudelft.nl
+https://online.stanford.edu/courses
+
+# ── Misc High-Quality Crawl Seeds ────────────────────────────────────────
+https://archive.org
+https://blog.archive.org
+https://www.rfc-editor.org
+https://www.iana.org
+https://www.w3.org/TR/
+https://schema.org

@@ -1,0 +1,138 @@
+# ── Technology ────────────────────────────────────────────────────────────────
+http://info.cern.ch
+http://example.com
+http://paulgraham.com
+http://www.joelonsoftware.com
+https://en.wikipedia.org/wiki/Technology
+https://en.wikipedia.org/wiki/Internet
+https://en.wikipedia.org/wiki/Computer_science
+https://en.wikipedia.org/wiki/Distributed_computing
+https://en.wikipedia.org/wiki/World_Wide_Web
+https://en.wikipedia.org/wiki/PageRank
+https://en.wikipedia.org/wiki/Web_crawler
+http://www.sciencedaily.com
+http://arxiv.org
+
+# ── News / Media ──────────────────────────────────────────────────────────────
+http://news.ycombinator.com
+http://apnews.com
+http://www.nasa.gov
+
+# ── Sports ────────────────────────────────────────────────────────────────────
+https://www.cbssports.com
+https://www.sports-reference.com
+https://en.wikipedia.org/wiki/Cricket
+https://en.wikipedia.org/wiki/Football
+https://en.wikipedia.org/wiki/NBA
+
+# ── Entertainment / Film ──────────────────────────────────────────────────────
+https://www.rottentomatoes.com
+https://en.wikipedia.org/wiki/Academy_Awards
+https://en.wikipedia.org/wiki/Film
+https://en.wikipedia.org/wiki/Art
+https://en.wikipedia.org/wiki/Architecture
+
+# ── Music ─────────────────────────────────────────────────────────────────────
+https://www.allmusic.com
+https://en.wikipedia.org/wiki/Music
+https://en.wikipedia.org/wiki/Billboard_Hot_100
+
+# ── Books / Literature ────────────────────────────────────────────────────────
+http://www.gutenberg.org
+https://openlibrary.org
+https://en.wikipedia.org/wiki/Literature
+
+# ── Health / Medicine ─────────────────────────────────────────────────────────
+https://www.nih.gov
+https://medlineplus.gov
+https://en.wikipedia.org/wiki/Medicine
+
+# ── History ───────────────────────────────────────────────────────────────────
+https://www.history.com
+https://en.wikipedia.org/wiki/History
+https://en.wikipedia.org/wiki/World_War_II
+https://en.wikipedia.org/wiki/Ancient_Rome
+
+# ── Geography / Travel ────────────────────────────────────────────────────────
+https://en.wikipedia.org/wiki/Geography
+https://en.wikipedia.org/wiki/United_States
+https://en.wikipedia.org/wiki/India
+
+# ── Science ───────────────────────────────────────────────────────────────────
+https://en.wikipedia.org/wiki/Mathematics
+https://en.wikipedia.org/wiki/Physics
+https://en.wikipedia.org/wiki/Biology
+https://en.wikipedia.org/wiki/Chemistry
+https://en.wikipedia.org/wiki/Astronomy
+https://en.wikipedia.org/wiki/Solar_System
+
+# ── Environment / Nature ──────────────────────────────────────────────────────
+https://www.nationalgeographic.com
+https://www.worldwildlife.org
+https://en.wikipedia.org/wiki/Climate_change
+
+# ── Economics / Finance ───────────────────────────────────────────────────────
+https://fred.stlouisfed.org
+https://en.wikipedia.org/wiki/Economics
+
+# ── Food ──────────────────────────────────────────────────────────────────────
+https://en.wikipedia.org/wiki/Cuisine
+
+# ── Philosophy / Social Sciences ─────────────────────────────────────────────
+https://en.wikipedia.org/wiki/Philosophy
+https://en.wikipedia.org/wiki/Psychology
+https://en.wikipedia.org/wiki/Religion
+https://en.wikipedia.org/wiki/Language
+
+# ── Law / Politics ────────────────────────────────────────────────────────────
+https://www.oyez.org
+https://en.wikipedia.org/wiki/Law
+https://en.wikipedia.org/wiki/United_States_Constitution
+
+# ── Education ─────────────────────────────────────────────────────────────────
+http://ocw.mit.edu
+http://www.khanacademy.org
+
+# ── Government / Public Data ──────────────────────────────────────────────────
+http://www.usa.gov
+http://data.gov
+http://census.gov
+
+# ── Universities ──────────────────────────────────────────────────────────────
+https://www.stanford.edu
+https://engineering.stanford.edu
+https://www.mit.edu
+https://web.mit.edu
+https://news.mit.edu
+
+# ── More Universities ─────────────────────────────────────────────────────────
+https://www.harvard.edu
+https://www.yale.edu
+https://www.princeton.edu
+https://www.upenn.edu
+https://www.cornell.edu
+https://www.brown.edu
+https://www.cmu.edu
+https://www.caltech.edu
+https://www.berkeley.edu
+https://www.ucla.edu
+https://www.gatech.edu
+https://www.purdue.edu
+https://www.wisc.edu
+https://www.washington.edu
+https://www.utexas.edu
+https://www.duke.edu
+https://www.northwestern.edu
+https://www.georgetown.edu
+https://www.cam.ac.uk
+https://www.imperial.ac.uk
+https://www.mcgill.ca
+https://www.nus.edu.sg
+https://www.iitb.ac.in
+https://www.tsinghua.edu.cn
+https://www.anu.edu.au
+https://www.usc.edu
+https://www.bu.edu
+https://www.psu.edu
+https://www.virginia.edu
+https://www.unc.edu

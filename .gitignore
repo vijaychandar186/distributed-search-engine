@@ -1,0 +1,38 @@
+# Compiled class files
+*.class
+bin/
+classes/
+classes-*/
+out/
+
+# JAR files (build artifacts only — except packaged service/job jars)
+*.jar
+!jars/lib/*.jar
+!jars/jobs/*.jar
+
+# Build artifacts
+build/
+
+# IDE files
+.idea/
+*.iml
+*.ipr
+*.iws
+.classpath
+.project
+.settings/
+
+# macOS
+.DS_Store
+__MACOSX/
+
+# KVS worker data directories
+worker*/
+__worker*/
+
+# Log files
+*.log
+log.properties
+
+# Test output
+test_results.json

@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="notebook">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Distributed Search Engine</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <div class="home-wrap">
+    <h1>Distributed Search Engine</h1>
+    <form class="search-bar" action="/search" method="get">
+      <div class="ac-wrap">
+        <input type="text" name="query" placeholder="Search the web..." autofocus autocomplete="off">
+        <div class="ac-dropdown"></div>
+      </div>
+      <button type="submit">Search</button>
+    </form>
+  </div>
+  <script>(function(){
+    var inp=document.querySelector('.ac-wrap input');
+    var dd=document.querySelector('.ac-dropdown');
+    if(!inp||!dd)return;
+    var sel=-1,items=[];
+    function show(terms){dd.innerHTML='';items=[];sel=-1;
+      terms.forEach(function(t){var d=document.createElement('div');
+        d.className='ac-item';d.textContent=t;
+        d.addEventListener('mousedown',function(e){e.preventDefault();inp.value=t;dd.style.display='none';inp.form.submit();});
+        dd.appendChild(d);items.push(d);});
+      dd.style.display=terms.length?'block':'none';}
+    var timer;
+    inp.addEventListener('input',function(){clearTimeout(timer);sel=-1;var q=this.value.trim();
+      if(q.length<2){dd.style.display='none';return;}
+      timer=setTimeout(function(){fetch('/autocomplete?q='+encodeURIComponent(q)).then(function(r){return r.json();}).then(show).catch(function(){});},150);});
+    inp.addEventListener('keydown',function(e){if(!items.length)return;
+      if(e.key==='ArrowDown'){e.preventDefault();sel=Math.min(sel+1,items.length-1);items.forEach(function(d,i){d.classList.toggle('ac-sel',i===sel);});if(sel>=0)inp.value=items[sel].textContent;}
+      else if(e.key==='ArrowUp'){e.preventDefault();sel=Math.max(sel-1,-1);items.forEach(function(d,i){d.classList.toggle('ac-sel',i===sel);});if(sel>=0)inp.value=items[sel].textContent;}
+      else if(e.key==='Enter'&&sel>=0){e.preventDefault();inp.value=items[sel].textContent;dd.style.display='none';inp.form.submit();}
+      else if(e.key==='Escape'){dd.style.display='none';}});
+    inp.addEventListener('blur',function(){setTimeout(function(){dd.style.display='none';},200);});
+  })();</script>
+</body>
+</html>
